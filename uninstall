@@ -1,0 +1,10 @@
+#!/bin/bash
+# Theme Uninstaller for omarchy-theme-black-nodaysidle
+set -euo pipefail
+
+TARGET_DIR="$HOME/.config/omarchy/themes/omarchy-theme-black-nodaysidle"
+HOOK_FILE="$HOME/.config/omarchy/hooks/theme-set.d/omarchy-theme-black-nodaysidle"
+
+rm -rf "$TARGET_DIR"
+rm -f "$HOOK_FILE"
+echo "✔ Removed omarchy-theme-black-nodaysidle link and hook."

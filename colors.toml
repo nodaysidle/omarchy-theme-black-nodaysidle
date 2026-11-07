@@ -1,0 +1,68 @@
+# omarchy-theme-black-nodaysidle — Master Palette Configuration
+# Strictly inspired by BlackArch Linux & Haute Cyberwarfare Minimalism.
+# Baseline: Pure absolute pitch black, stark charcoal gray, silver/white typographic legibility,
+# and razor-sharp aggressive neon crimson / dark blood-red accents.
+
+mode = "dark"
+theme_type = "dark"
+
+# Primary & Secondary Accents
+accent = "#cc0000"
+muted = "#444444"
+selection = "#1a1a1a"
+selection_background = "#1a1a1a"
+selection_foreground = "#ffffff"
+
+# Background Hierarchy (Pure pitch black ground)
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#121212"
+
+# Foreground Hierarchy (High-legibility silver & stark white)
+foreground = "#e0e0e0"
+dark_foreground = "#555555"
+light_foreground = "#a0a0a0"
+bright_foreground = "#ffffff"
+
+# Terminal & Interactive Cursors
+cursor = "#cc0000"
+
+# ANSI 16-Color Palette (Crimson, Blood-Red & Monochromatic Silver Cascade)
+red = "#cc0000"
+green = "#808080"
+yellow = "#c0c0c0"
+blue = "#800000"
+magenta = "#cc0000"
+cyan = "#e0e0e0"
+orange = "#cc0000"
+brown = "#800000"
+
+bright_red = "#ff1a1a"
+bright_green = "#b0b0b0"
+bright_yellow = "#ffffff"
+bright_blue = "#a30000"
+bright_magenta = "#ff3333"
+bright_cyan = "#ffffff"
+
+# Explicit ANSI indexing for terminal emulators & multiplexers
+color0 = "#000000"
+color1 = "#cc0000"
+color2 = "#808080"
+color3 = "#c0c0c0"
+color4 = "#800000"
+color5 = "#cc0000"
+color6 = "#e0e0e0"
+color7 = "#e0e0e0"
+color8 = "#444444"
+color9 = "#ff1a1a"
+color10 = "#b0b0b0"
+color11 = "#ffffff"
+color12 = "#a30000"
+color13 = "#ff3333"
+color14 = "#ffffff"
+color15 = "#ffffff"
+
+# Hyprland Active and Inactive Border Rules
+hyprland_active_border = "rgb(cc0000) rgb(800000) 45deg"
+hyprland_inactive_border = "rgb(121212)"
