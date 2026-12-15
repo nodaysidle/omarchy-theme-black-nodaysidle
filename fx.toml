@@ -1,0 +1,11 @@
+# Afterburn-inspired visual effects for omarchy-theme-black-nodaysidle
+rotate_speed = 0
+glow_range = 10
+glow_power = 3
+glow_alpha = "66"
+dim = 0.1
+cursor_fx = "katana"
+ember_style = "burst"
+ember_flare = "FF3333"
+ember_ember = "CC0000"
+ember_rust = "800000"

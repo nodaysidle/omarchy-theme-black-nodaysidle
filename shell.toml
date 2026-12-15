@@ -93,3 +93,8 @@ style            = "solid"
 active-color     = "#cc0000"
 occupied-color   = "#800000"
 empty-color      = "#1a1a1a"
+
+[corgi]
+accent = "#CC0000"
+warm   = "#FF8C00"
+hot    = "#FF3333"
