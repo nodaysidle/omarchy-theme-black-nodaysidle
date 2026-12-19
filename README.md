@@ -20,11 +20,11 @@ Anchored in an absolute pitch-black ground (`#000000`) paired with surgical silv
 | **Charcoal Surface** | `#121212` | Inactive window borders, secondary sunken surfaces |
 | **Subdued Carbon** | `#1A1A1A` | Menu cards, selection highlights, separator acrylic |
 | **Neon Crimson** | `#CC0000` | Primary accent, active border start, cursor focus |
-| **Dark Blood Red** | `#800000` | Active border transition, muted accents, escapes |
+| **Dark Blood Red** | `#800000` | Active border transition, muted accents |
 | **Alert Red** | `#FF1A1A` | Critical urgency, destructive triggers, hover glow |
 | **Monospace Silver** | `#E0E0E0` | Primary high-contrast text & Fish commands |
 | **Stark White** | `#FFFFFF` | Bright highlight beacon & selection foreground |
-| **Charcoal Ash** | `#555555` | Line numbers, code comments, subtle metadata |
+| **Charcoal Ash** | `#767676` | Line numbers, code comments, subtle metadata |
 | **Muted Telemetry** | `#A0A0A0` | Secondary labels, string quotes, graph readouts |
 
 ---
@@ -55,8 +55,8 @@ Engineered from the ground up for **Ghostty** and the **Herdr** AI agent supervi
 ### 5. Fish Shell Dynamic Syntax Highlighting
 Integrated lifecycle hook (`hooks/omarchy-theme-black-nodaysidle`) hooks into Fish shell syntax coloring:
 * **Commands:** Silver (`e0e0e0 --bold`)
-* **Errors & Redirections:** Aggressive Crimson (`cc0000 --bold`)
-* **Keywords & Operators:** Blood Red (`cc0000` / `800000`)
+* **Errors & Redirections:** Aggressive Crimson (`eb0000 --bold`)
+* **Keywords & Operators:** Blood Red (`eb0000` / `f21313`)
 * **Selections:** Dark Charcoal (`1a1a1a`)
 
 ### 6. Curated Native 2560x1440 Wallpapers

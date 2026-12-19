@@ -4,15 +4,15 @@
 theme[main_bg]="#000000"
 theme[main_fg]="#E0E0E0"
 theme[title]="#FFFFFF"
-theme[hi_fg]="#CC0000"
+theme[hi_fg]="#EB0000"
 
 theme[selected_bg]="#1A1A1A"
 theme[selected_fg]="#FFFFFF"
 
-theme[inactive_fg]="#555555"
+theme[inactive_fg]="#767676"
 theme[graph_text]="#A0A0A0"
 theme[meter_bg]="#121212"
-theme[proc_misc]="#CC0000"
+theme[proc_misc]="#EB0000"
 
 theme[cpu_box]="#CC0000"
 theme[mem_box]="#800000"
