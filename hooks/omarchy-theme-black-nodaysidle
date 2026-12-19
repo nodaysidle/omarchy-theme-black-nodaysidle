@@ -12,18 +12,18 @@ if [[ "$THEME" == "omarchy-theme-black-nodaysidle" || "$THEME" == "Omarchy Theme
 # Generated for omarchy-theme-black-nodaysidle (BlackArch Hacker Aesthetic)
 set -g fish_color_normal e0e0e0
 set -g fish_color_command e0e0e0 --bold
-set -g fish_color_keyword cc0000 --bold
+set -g fish_color_keyword eb0000 --bold
 set -g fish_color_quote a0a0a0
-set -g fish_color_redirection cc0000
-set -g fish_color_end 800000
-set -g fish_color_error cc0000 --bold
+set -g fish_color_redirection eb0000
+set -g fish_color_end f21313
+set -g fish_color_error eb0000 --bold
 set -g fish_color_param c0c0c0
-set -g fish_color_comment 555555
+set -g fish_color_comment 767676
 set -g fish_color_selection --background=1a1a1a
 set -g fish_color_search_match --background=1a1a1a
-set -g fish_color_operator cc0000
-set -g fish_color_escape 800000
-set -g fish_color_autosuggestion 444444
+set -g fish_color_operator eb0000
+set -g fish_color_escape f21313
+set -g fish_color_autosuggestion 5b5b5b
 EOF
 
   # 2. Update universal fish variables for active sessions
@@ -31,18 +31,18 @@ EOF
     fish -c "
       set -U fish_color_normal e0e0e0
       set -U fish_color_command e0e0e0 --bold
-      set -U fish_color_keyword cc0000 --bold
+      set -U fish_color_keyword eb0000 --bold
       set -U fish_color_quote a0a0a0
-      set -U fish_color_redirection cc0000
-      set -U fish_color_end 800000
-      set -U fish_color_error cc0000 --bold
+      set -U fish_color_redirection eb0000
+      set -U fish_color_end f21313
+      set -U fish_color_error eb0000 --bold
       set -U fish_color_param c0c0c0
-      set -U fish_color_comment 555555
+      set -U fish_color_comment 767676
       set -U fish_color_selection --background=1a1a1a
       set -U fish_color_search_match --background=1a1a1a
-      set -U fish_color_operator cc0000
-      set -U fish_color_escape 800000
-      set -U fish_color_autosuggestion 444444
+      set -U fish_color_operator eb0000
+      set -U fish_color_escape f21313
+      set -U fish_color_autosuggestion 5b5b5b
     " >/dev/null 2>&1 || true
   fi
 

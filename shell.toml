@@ -76,7 +76,7 @@ background-alpha = 1.00
 text             = "#e0e0e0"
 border           = "#cc0000"
 border-alpha     = 0.95
-urgency-low      = "#555555"
+urgency-low      = "#767676"
 urgency-normal   = "#cc0000"
 urgency-critical = "#ff1a1a"
 
